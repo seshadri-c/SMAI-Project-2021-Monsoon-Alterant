@@ -25,7 +25,7 @@ SMAI course project (Monsoon 2021, IIIT Hyderabad), team **Alterant**. We re-imp
 
 ## Dataset
 
-Pretrained ImageNet models from `torchvision`; the report names Mini ImageNet for comparison and analysis. The qualitative experiments use a handful of single images (cat, ostrich, baboon, dog, flamingo, jellyfish, snail). Only `data/img_1.jpeg`, `data/img_2.jpeg`, `src/jellyfish.jpg` and `src/snail.jpg` are in this repository; the other test images were loaded from a Colab workspace.
+Pretrained ImageNet models from `torchvision`; the report names Mini ImageNet for comparison and analysis. The qualitative experiments use a handful of single images (cat, ostrich, baboon, dog, flamingo, jellyfish, snail). Only `data/img_2.jpeg`, `src/jellyfish.jpg` and `src/snail.jpg` are in this repository; the other test images were loaded from a Colab workspace.
 
 ## Results
 
@@ -55,7 +55,7 @@ src/SMAI_Project_Architecture_1_VGG_19.ipynb   Architecture 1, VGG-19
 src/SMAI_Architecture_2.ipynb                  class-score maximisation with regularisation
 src/Heatmap_Generation.ipynb                   occlusion-sensitivity heat maps
 src/jellyfish.jpg, src/snail.jpg               sample images for the heat-map notebook
-data/                                          two sample images
+data/                                          one sample image
 docs/                                          figures used in this README (cropped from the report)
 ```
 
